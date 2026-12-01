@@ -1,2 +1,3 @@
 # Retro-Rhythm-
-2d platformer where you're collecting coins and avoiding obstacles with cute avatars!!
+A cute 2D rhythm-platformer where you jump, dodge obstacles, and collect coins to the beat.
+
